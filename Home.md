@@ -28,7 +28,7 @@ The workflow that carries out the CI/CD also executes a Postman collection of te
 
 ### Book Microservice Database Design
 
-<img src="https://github.com/user-attachments/assets/91e29fb2-3ba4-4aa0-8b27-4f91abd30ec5" width="70%"/> 
+<img src="https://github.com/user-attachments/assets/91e29fb2-3ba4-4aa0-8b27-4f91abd30ec5" width="60%"/> 
  
 ### Code
 
