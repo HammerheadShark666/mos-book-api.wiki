@@ -26,6 +26,10 @@ The Github repository is integrated with Azure to provide continuous integration
 
 The workflow that carries out the CI/CD also executes a Postman collection of tests on the deployed api.
 
+### Book Microservice Database Design
+
+<img src="https://github.com/user-attachments/assets/91e29fb2-3ba4-4aa0-8b27-4f91abd30ec5" width="70%"/> 
+ 
 ### Code
 
 The code for **mos-book-api** can be found at [code](https://github.com/HammerheadShark666/mos-book-api)
